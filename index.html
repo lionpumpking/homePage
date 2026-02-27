@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>个人主页 | 未来式展示</title>
+    <meta name="description" content="一份用于炫技展示的个人主页，包含现代化布局、动态视觉与交互效果。" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="fx-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <div class="logo">AURORA</div>
+      <nav class="nav">
+        <a href="#about">简介</a>
+        <a href="#highlights">亮点</a>
+        <a href="#projects">作品</a>
+        <a href="#contact">联系</a>
+      </nav>
+      <button class="cta">获取简历</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-text" data-reveal>
+          <div class="badge">可用状态 · <span id="local-time">--:--</span></div>
+          <h1>
+            EA803B
+            <span class="accent">全栈开发者</span>
+          </h1>
+          <p class="subtitle">
+            擅长 Java Web、Android 原生与前端 Vue/React，专注交付高性能业务体验。
+          </p>
+          <p class="typing">擅长：<span id="typing"></span></p>
+
+          <div class="hero-actions">
+            <button class="primary">预约合作</button>
+            <button class="ghost">浏览作品集</button>
+          </div>
+          <div class="stats">
+            <div>
+              <strong id="work-duration">--</strong>
+              <span>工作年限</span>
+            </div>
+            <div>
+              <strong>3</strong>
+              <span>核心方向</span>
+            </div>
+            <div>
+              <strong>4</strong>
+              <span>技术栈</span>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="hero-visual" data-reveal>
+          <div class="avatar-shell">
+            <img src="assets/avatar.svg" alt="个人头像" />
+            <div class="orbit"></div>
+            <div class="orbit orbit-delay"></div>
+          </div>
+          <div class="floating-card">
+            <h3>企业级 Web 架构</h3>
+            <p>兼顾性能与可维护性，支持复杂业务快速迭代。</p>
+          </div>
+          <div class="floating-card alt">
+            <h3>Android 原生体验</h3>
+            <p>深度适配设备特性，保障流畅稳定的移动端体验。</p>
+          </div>
+
+        </div>
+      </section>
+
+      <section id="about" class="about" data-reveal>
+        <div class="section-title">
+          <span>About</span>
+          <h2>简介</h2>
+        </div>
+        <div class="about-grid">
+          <p>
+            聚焦业务落地与体验细节，擅长在 Java Web 与前端工程之间构建稳定高效的技术栈。
+            同时具备 Android 原生开发能力，能在多端协作中实现一致体验与高性能交付。
+          </p>
+          <div class="skill-tags">
+            <span>Java Web</span>
+            <span>Spring Boot</span>
+            <span>Android 原生</span>
+            <span>Vue</span>
+            <span>React</span>
+            <span>前端工程化</span>
+          </div>
+        </div>
+
+      </section>
+
+      <section id="highlights" class="highlights" data-reveal>
+        <div class="section-title">
+          <span>Highlights</span>
+          <h2>亮点</h2>
+        </div>
+        <div class="card-grid">
+          <article class="glass-card">
+            <h3>高并发 Web 服务</h3>
+            <p>以稳定性与可扩展性为核心，构建企业级后台与接口系统。</p>
+          </article>
+          <article class="glass-card">
+            <h3>移动端原生体验</h3>
+            <p>深入系统能力，保障 Android 端的性能与稳定性。</p>
+          </article>
+          <article class="glass-card">
+            <h3>前端工程协同</h3>
+            <p>Vue 与 React 双栈协作，提升交付效率与体验一致性。</p>
+          </article>
+        </div>
+
+      </section>
+
+      <section class="timeline" data-reveal>
+        <div class="section-title">
+          <span>Journey</span>
+          <h2>历程</h2>
+        </div>
+        <div class="timeline-list">
+          <div class="timeline-item">
+            <div class="dot"></div>
+            <div>
+              <h4>2025.03 — 至今</h4>
+              <p>SI-TECH · 负责 Java Web 与多端业务协同开发。</p>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <section id="projects" class="projects" data-reveal>
+        <div class="section-title">
+          <span>Works</span>
+          <h2>精选作品</h2>
+        </div>
+        <div class="card-grid">
+          <article class="glass-card project">
+            <h3>企业协作平台</h3>
+            <p>基于 Java Web 构建的高可用业务中台，支持多角色协作。</p>
+            <div class="chip">Java Web / 中台 / 高可用</div>
+          </article>
+          <article class="glass-card project">
+            <h3>移动运营助手</h3>
+            <p>Android 原生客户端，覆盖复杂流程与离线场景。</p>
+            <div class="chip">Android / 原生 / 性能</div>
+          </article>
+          <article class="glass-card project">
+            <h3>前端组件体系</h3>
+            <p>Vue 与 React 双栈组件库，提升跨团队交付效率。</p>
+            <div class="chip">Vue / React / 组件化</div>
+          </article>
+        </div>
+
+      </section>
+
+      <section id="contact" class="contact" data-reveal>
+        <div class="section-title">
+          <span>Contact</span>
+          <h2>联系</h2>
+        </div>
+        <div class="contact-card">
+          <div>
+            <h3>让体验更具力量</h3>
+            <p>对合作或项目感兴趣，欢迎随时联系。</p>
+          </div>
+          <button class="primary">发送合作邀请</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 EA803B · SI-TECH</span>
+    </footer>
+
+
+    <script src="script.js"></script>
+  </body>
+</html>

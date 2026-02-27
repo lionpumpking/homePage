@@ -1,0 +1,9 @@
+{
+  "name": "aurora-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pure frontend portfolio page",
+  "scripts": {
+    "start": "powershell -Command \"Start-Process index.html\""
+  }
+}
